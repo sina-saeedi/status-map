@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-16T11:33:40.208Z",
+  "updatedAt": "2026-12-16T20:25:17.317Z",
   "targets": [
     {
       "id": "frankfurt",
       "status": "slow",
-      "latencyMs": 473
+      "latencyMs": 409
     },
     {
       "id": "virginia",
       "status": "up",
-      "latencyMs": 216
+      "latencyMs": 176
     },
     {
       "id": "tokyo",
       "status": "slow",
-      "latencyMs": 308
+      "latencyMs": 443
     },
     {
       "id": "sydney",
       "status": "slow",
-      "latencyMs": 430
+      "latencyMs": 597
     },
     {
       "id": "saopaulo",
       "status": "slow",
-      "latencyMs": 532
+      "latencyMs": 560
     }
   ]
 }
